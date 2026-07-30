@@ -1,0 +1,2 @@
+import"./assets/header-781bd403.js";const i=document.querySelectorAll(".faq-top-text-btn");i.forEach(e=>e.addEventListener("click",a));function a(e){const t=e.currentTarget.closest(".faq-list-item");document.querySelectorAll(".faq-list-item").forEach(s=>{s!==t&&(s.classList.remove("faq-open"),s.querySelector(".faq-bottom-text").classList.remove("is-visible"))});const o=t.querySelector(".faq-bottom-text");o.classList.toggle("is-visible"),o.classList.contains("is-visible")?t.classList.add("faq-open"):t.classList.remove("faq-open")}
+//# sourceMappingURL=commonHelpers3.js.map
