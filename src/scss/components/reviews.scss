@@ -1,0 +1,138 @@
+.reviews-section {
+  @include media(desktop) {
+  }
+}
+
+.reviews-bg-wrapper {
+  padding-top: 48px;
+  padding-bottom: 48px;
+  max-width: 375px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    max-width: 1440px;
+  }
+}
+
+.reviews-container {
+  @include media(desktop) {
+  }
+}
+
+.reviews-content-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.reviews-text-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.reviews-title {
+  @include media(desktop) {
+  }
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+  }
+}
+
+.reviews-list-item {
+  background: #f2e8cf;
+  border: 2px solid rgba(92, 14, 12, 0.5);
+  border-radius: 24px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+
+  &:nth-child(2) {
+    .reviews-item-avatar-wrapper {
+      background: #ff9128;
+    }
+  }
+
+  &:nth-child(3) {
+    .reviews-item-avatar-wrapper {
+      background: #5cb7fe;
+    }
+  }
+
+  @include media(desktop) {
+    max-width: 374px;
+  }
+}
+
+.reviews-rating-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 16px;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-icon {
+  @include media(desktop) {
+  }
+}
+
+.reviews-item-text {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #1b2910;
+  margin-bottom: 24px;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-item-name-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-item-avatar-wrapper {
+  border-radius: 9999px;
+  min-width: 40px;
+  height: 40px;
+  max-width: max-content;
+
+  @include media(desktop) {
+  }
+}
+
+.reviews-img {
+  @include media(desktop) {
+  }
+}
+
+.reviews-item-name {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #5c0e0c;
+
+  @include media(desktop) {
+  }
+}
