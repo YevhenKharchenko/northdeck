@@ -1,5 +1,5 @@
 .context-menu {
-  background: #f2f5f7;
+  background: #e8d5a3;
   display: none;
   justify-content: center;
   align-items: center;
@@ -29,15 +29,14 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
+  gap: 32px;
 }
 
 .context-list-link {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #1b2910;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #2b1f0e;
   display: flex;
   justify-content: center;
   align-items: center;

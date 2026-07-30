@@ -1,12 +1,12 @@
 .footer {
-  background: #030303;
-  border-top: 2px solid rgba(255, 255, 255, 0.35);
+  background: #4a7c59;
+  border-top: 1px solid #ffc933;
   padding-top: 48px;
   padding-bottom: 16px;
 
   @include media(desktop) {
-    padding-top: 32px;
-    padding-bottom: 32px;
+    padding-top: 48px;
+    padding-bottom: 48px;
   }
 }
 
@@ -26,8 +26,8 @@
 .footer-logo-link {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-bottom: 100px;
+  justify-content: center;
+  margin-bottom: 32px;
 
   @include media(desktop) {
     margin-bottom: 0;
@@ -35,19 +35,8 @@
   }
 }
 
-.footer-logo-text {
-  font-family: 'Archivo Black', sans-serif;
-  font-weight: 400;
-  font-size: 28px;
-  line-height: 1;
-  color: #fff;
-
-  @include media(desktop) {
-  }
-}
-
 .footer-nav {
-  margin-bottom: 8px;
+  margin-bottom: 12px;
 
   @include media(desktop) {
     margin-bottom: 0;
@@ -59,12 +48,9 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 16px;
+  gap: 24px;
 
   @include media(desktop) {
-    flex-direction: column;
-    align-items: end;
-    gap: 6px;
   }
 }
 
@@ -77,23 +63,23 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: 'Nunito', sans-serif;
+  font-family: 'DM Sans', sans-serif;
   font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #fff;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #fff4dd;
 
   @include media(desktop) {
   }
 }
 
 .footer-text {
-  font-family: 'Nunito', sans-serif;
+  font-family: 'DM Sans', sans-serif;
   font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
+  font-size: 14px;
+  line-height: 1.6;
   text-align: center;
-  color: #fff;
+  color: #fff4dd;
 
   @include media(desktop) {
     order: 2;

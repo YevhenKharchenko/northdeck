@@ -1,4 +1,6 @@
 .features-section {
+  background: linear-gradient(180deg, #e8d5a3 0%, #faf0dd 90%, #fff 100%);
+
   @include media(desktop) {
   }
 }
@@ -11,8 +13,8 @@
   margin-right: auto;
 
   @include media(desktop) {
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding-top: 100px;
+    padding-bottom: 100px;
     max-width: 1440px;
   }
 }
@@ -40,7 +42,7 @@
 .features-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
 
   @include media(desktop) {
     flex-direction: row;
@@ -52,85 +54,44 @@
 }
 
 .features-list-item {
-  border-radius: 32px;
-  padding: 28px;
+  background: #f5e6c8;
+  border: 1px solid #8a4d00;
+  border-radius: 16px;
+  padding: 23px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
-
-  &:nth-child(odd) {
-    background: #ff9128;
-    border: 4px solid rgba(92, 14, 12, 0.5);
-  }
-
-  &:nth-child(even) {
-    background: #5cb7fe;
-    border: 4px solid #128ffd;
-  }
 
   @include media(desktop) {
-    &:nth-child(odd) {
-      max-width: 558px;
-    }
-
-    &:nth-child(even) {
-      max-width: 387px;
-    }
-
-    &:nth-child(1) {
-      order: 1;
-    }
-
-    &:nth-child(2) {
-      order: 2;
-    }
-
-    &:nth-child(3) {
-      order: 4;
-    }
-
-    &:nth-child(4) {
-      order: 3;
-    }
+    padding: 31px;
+    max-width: 628px;
   }
 }
 
-.features-icon-wrapper {
-  background: rgba(255, 255, 255, 0.16);
-  border-radius: 16px;
-  min-width: 64px;
-  height: 64px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  max-width: max-content;
+.features-img {
+  margin-bottom: 16px;
 
-  @include media(desktop) {
-  }
-}
-
-.features-icon {
   @include media(desktop) {
   }
 }
 
 .features-item-title {
-  font-family: 'Bricolage Grotesque', sans-serif;
+  font-family: 'Playfair Display', sans-serif;
   font-weight: 700;
   font-size: 24px;
-  line-height: 1.16667;
-  color: #1b2910;
+  line-height: 1;
+  color: #2b1f0e;
+  margin-bottom: 8px;
 
   @include media(desktop) {
   }
 }
 
 .features-item-text {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-weight: 500;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #1b2910;
+  color: #2b1f0e;
 
   @include media(desktop) {
   }

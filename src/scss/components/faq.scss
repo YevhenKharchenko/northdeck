@@ -1,5 +1,5 @@
 .faq-section {
-  background: #794028;
+  background: #4a7c59;
 
   @include media(desktop) {
   }
@@ -11,16 +11,11 @@
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
-  background-image: url(../img/faq/faq-bg-mob.jpg);
-  background-repeat: no-repeat;
-  background-position: top center;
-  background-size: cover;
 
   @include media(desktop) {
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding-top: 100px;
+    padding-bottom: 100px;
     max-width: 1440px;
-    background-image: url(../img/faq/faq-bg-desk.jpg);
   }
 }
 
@@ -29,8 +24,8 @@
   }
 }
 
-.faq-title {
-  color: #f2e8cf;
+.faq-subtitle {
+  color: #fff4dd;
 
   @include media(desktop) {
   }
@@ -41,14 +36,14 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
 
   @include media(desktop) {
   }
 }
 
 .faq-list-item {
-  background: #f2f5f7;
+  background: #f5e6c8;
   border-radius: 16px;
   padding: 24px;
   display: flex;
@@ -57,7 +52,7 @@
   width: 100%;
 
   @include media(desktop) {
-    max-width: 800px;
+    max-width: 612px;
   }
 }
 
@@ -94,15 +89,15 @@
 }
 
 .faq-icon {
-  min-width: 24px;
+  min-width: 20px;
 }
 
 .faq-btn-text {
-  font-family: 'Bricolage Grotesque', sans-serif;
+  font-family: 'Playfair Display', sans-serif;
   font-weight: 700;
   font-size: 20px;
-  line-height: 1.2;
-  color: #5c0e0c;
+  line-height: 1.3;
+  color: #2b1f0e;
   text-align: left;
 
   @include media(desktop) {
@@ -110,11 +105,11 @@
 }
 
 .faq-bottom-text {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #1b2910;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #2b1f0e;
 
   @include media(desktop) {
   }

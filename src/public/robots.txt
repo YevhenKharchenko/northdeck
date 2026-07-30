@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://digitalharvest.pro/sitemap.xml
+Sitemap: https://northdeck.site/sitemap.xml

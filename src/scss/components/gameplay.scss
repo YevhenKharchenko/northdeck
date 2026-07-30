@@ -1,5 +1,5 @@
 .gameplay-section {
-  background: #1a2f16;
+  background: #e8d5a3;
 
   @include media(desktop) {
   }
@@ -13,10 +13,9 @@
   margin-right: auto;
 
   @include media(desktop) {
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding-top: 96px;
+    padding-bottom: 96px;
     max-width: 1440px;
-    position: relative;
   }
 }
 
@@ -36,118 +35,46 @@
 }
 
 .gameplay-title {
-  color: #f2e8cf;
-
   @include media(desktop) {
-    margin-bottom: 64px;
   }
 }
 
 .gameplay-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
 
   @include media(desktop) {
     flex-direction: row;
     justify-content: center;
     align-items: stretch;
-    gap: 32px;
-    position: relative;
-    z-index: 1;
+    gap: 24px;
   }
 }
 
 .gameplay-list-item {
-  padding: 0px 0px 24px;
+  background: rgba(92, 26, 0, 0.8);
+  border-radius: 16px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
-  align-items: center;
-
-  &:nth-child(1) {
-    .gameplay-icon-container {
-      background: rgba(43, 108, 0, 0.2);
-    }
-
-    .gameplay-icon-wrapper {
-      @include media(desktop) {
-        transform: rotate(1deg);
-      }
-    }
-  }
-
-  &:nth-child(2) {
-    .gameplay-icon-container {
-      background: rgba(255, 126, 33, 0.2);
-    }
-
-    .gameplay-icon-wrapper {
-      @include media(desktop) {
-        transform: rotate(-1deg);
-      }
-    }
-  }
-
-  &:nth-child(3) {
-    .gameplay-icon-container {
-      background: rgba(255, 213, 79, 0.2);
-    }
-
-    .gameplay-icon-wrapper {
-      @include media(desktop) {
-        transform: rotate(1deg);
-      }
-    }
-  }
+  align-items: start;
 
   @include media(desktop) {
-    max-width: 362px;
-  }
-}
-
-.gameplay-item-number {
-  background: #794028;
-  border: 4px solid #ffd54f;
-  border-radius: 9999px;
-  font-family: 'Bricolage Grotesque', sans-serif;
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1.16667;
-  text-align: center;
-  color: #f2e8cf;
-  min-width: 96px;
-  height: 96px;
-  max-width: max-content;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-bottom: 8px;
-
-  @include media(desktop) {
+    max-width: 342px;
   }
 }
 
 .gameplay-icon-wrapper {
-  background: #f2f5f7;
-  border-radius: 16px;
-  padding: 20px 8px 8px;
-  margin-bottom: 20px;
-  width: 100%;
-  min-height: 188px;
-  display: flex;
-
-  @include media(desktop) {
-  }
-}
-
-.gameplay-icon-container {
-  border-radius: 12px;
-  padding: 32px;
-  min-height: 100%;
-  width: 100%;
+  background: #4a7c59;
+  border-radius: 9999px;
+  min-width: 48px;
+  width: 48px;
+  height: 48px;
   display: flex;
   justify-content: center;
   align-items: center;
+  margin-bottom: 24px;
 
   @include media(desktop) {
   }
@@ -159,41 +86,24 @@
 }
 
 .gameplay-item-title {
-  font-family: 'Bricolage Grotesque', sans-serif;
+  font-family: 'Playfair Display', sans-serif;
   font-weight: 700;
   font-size: 24px;
-  line-height: 1.16667;
-  text-align: center;
-  color: #f2e8cf;
-  margin-bottom: 8px;
+  line-height: 1;
+  color: #fff4dd;
+  margin-bottom: 16px;
 
   @include media(desktop) {
   }
 }
 
 .gameplay-item-text {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-weight: 500;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  text-align: center;
-  color: #f2e8cf;
+  color: #fff4dd;
 
   @include media(desktop) {
-  }
-}
-
-.gameplay-line {
-  display: none;
-
-  @include media(desktop) {
-    display: block;
-    background: #794028;
-    width: 1156px;
-    height: 4px;
-    position: absolute;
-    top: 420px;
-    left: 50%;
-    transform: translateX(-50%);
   }
 }
